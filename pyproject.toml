@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nflvalue"
+version = "0.0.1"
+description = "Advanced NFL player value metrics (WAR/VORP-style)"
+requires-python = ">=3.10"
+dependencies = [
+    "nflreadpy",
+    "polars",
+    "pandas",
+    "duckdb",
+    "pyarrow",
+    "pyyaml",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "statsmodels",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+    "jupyter",
+    "pre-commit",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
