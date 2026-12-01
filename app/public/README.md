@@ -1,0 +1,3 @@
+# App Public
+
+Static assets.

@@ -1,0 +1,8 @@
+# Positional value adjustment so wins are comparable across positions.
+# Values are placeholders. Set with domain-expert review and document the reasoning
+# in docs/decisions/.
+adjustments:
+  QB: null
+  RB: null
+  WR: null
+  TE: null

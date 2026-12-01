@@ -1,0 +1,13 @@
+# Global project settings
+seasons:
+  start: 2021
+  end: 2025          # update as seasons complete
+paths:
+  data_dir: data
+  raw: data/raw
+  staging: data/staging
+  marts: data/marts
+  metrics_out: data/metrics_out
+  external: data/external
+environment: dev
+canonical_player_id: gsis_id

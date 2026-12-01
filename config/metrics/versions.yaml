@@ -1,0 +1,2 @@
+# Current metric version. Bump on any methodology change and log it in docs/changelog.md
+current_version: v0.0.1

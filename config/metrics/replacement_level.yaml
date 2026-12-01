@@ -1,0 +1,17 @@
+# Replacement-level definition per position.
+# method: "snap_based" (next-best players by snaps) or "salary_based" (minimum-salary baseline)
+# These are ASSUMPTIONS. Keep them explicit, documented, and easy to vary.
+default_method: snap_based
+positions:
+  QB:
+    method: snap_based
+    note: "Define tier, e.g. QB2 group by snaps. TBD."
+  RB:
+    method: snap_based
+    note: "TBD (e.g. RB3 tier)."
+  WR:
+    method: snap_based
+    note: "TBD."
+  TE:
+    method: snap_based
+    note: "TBD."
